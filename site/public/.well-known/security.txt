@@ -1,0 +1,5 @@
+Contact: https://github.com/Gnosil/semantix/security/advisories/new
+Expires: 2027-08-01T00:00:00Z
+Preferred-Languages: en, zh-CN
+Canonical: https://semantix.ensureok.ai/.well-known/security.txt
+Policy: https://github.com/Gnosil/semantix/security/policy
