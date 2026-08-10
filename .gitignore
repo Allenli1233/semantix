@@ -19,3 +19,4 @@ site/.wrangler/
 *.db
 *.db-journal
 /semantix
+.worktrees/
